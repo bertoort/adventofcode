@@ -1,6 +1,6 @@
 module adventofcode/m
 
-go 1.21
+go 1.26
 
 require gopkg.in/go-playground/assert.v1 v1.2.1
 
